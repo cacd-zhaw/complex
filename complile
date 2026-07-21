@@ -1,0 +1,3 @@
+#!/bin/sh
+g++ -g -std=c++17 -Wall -Wextra -o my_complex_app main.cpp my_complex.cpp
+
